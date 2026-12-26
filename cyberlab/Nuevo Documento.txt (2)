@@ -1,0 +1,4 @@
+LAB_DIR="$HOME/max-blueteam-cyberlab"
+ls -ld "$LAB_DIR" 2>/dev/null || true
+command -v bash tar git brave-browser gnome-terminal 2>/dev/null || true
+systemctl is-active nftables 2>/dev/null || true
